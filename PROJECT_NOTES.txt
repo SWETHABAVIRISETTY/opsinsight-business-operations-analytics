@@ -1,0 +1,13 @@
+PROJECT CHECKLIST
+- [x] Interactive operations dashboard
+- [x] Synthetic sample dataset (600 case records)
+- [x] Date/process/region/priority filters
+- [x] KPI cards and interactive charts
+- [x] Process and team analysis
+- [x] Automated observations
+- [x] CSV upload and schema validation
+- [x] Data-quality checks and CSV export
+- [x] Optional SQLite persistence
+- [x] Windows run script and setup guide
+
+Before interview use: run the app, explore each tab, and practice explaining the KPI calculations. This is a portfolio demonstration built with synthetic data.
